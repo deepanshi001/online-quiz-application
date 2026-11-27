@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Quiz Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="quiz-container">
+    <header>
+      <p class="eyebrow">TEST YOUR KNOWLEDGE</p>
+      <h1>Online Quiz</h1>
+      <p class="subtitle">Answer the questions and see your score!</p>
+    </header>
+
+    <section id="quiz-screen" class="card">
+      <div class="quiz-top">
+        <span id="question-count">Question 1 of 5</span>
+        <span id="score-label">Score: 0</span>
+      </div>
+      <div class="progress-track"><div id="progress-bar"></div></div>
+      <h2 id="question">Question appears here</h2>
+      <div id="options" class="options"></div>
+      <p id="feedback" class="feedback" aria-live="polite"></p>
+      <div class="buttons">
+        <button id="previous-btn" class="secondary" type="button">Previous</button>
+        <button id="next-btn" type="button">Next</button>
+      </div>
+    </section>
+
+    <section id="result-screen" class="card result hidden">
+      <div class="result-icon">★</div>
+      <h2>Quiz Completed!</h2>
+      <p id="result-message">Your result is ready.</p>
+      <p class="final-score" id="final-score">0 / 5</p>
+      <button id="restart-btn" type="button">Try Again</button>
+    </section>
+    <footer>Made with HTML, CSS and JavaScript</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
